@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dies Natalis 2025 - Lomba Kreatif Mahasiswa | Kampus Amamapare</title>
+    <meta name="description" content="Dies Natalis 2025 Kampus Amamapare - 10 Kategori Lomba Kreatif dengan hadiah total Rp 51.250.000. Daftar sekarang dan menangkan diskon SPP hingga 50%!">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+            --text-color: #2c3e50;
+            --text-light: #7f8c8d;
+            --background-light: #f8f9fa;
+            --border-color: #ecf0f1;
+            --shadow-light: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --shadow-medium: 0 5px 20px rgba(0, 0, 0, 0.15);
+            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-card: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.9));
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background: var(--gradient-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            background: var(--gradient-card);
+            padding: 50px 30px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-medium);
+            margin-bottom: 40px;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-color), var(--secondary-color), var(--success-color));
+        }
+
+        .header h1 {
+            color: var(--primary-color);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            letter-spacing: -0.02em;
+        }
+
+        .header .subtitle {
+            color: var(--text-light);
+            font-size: clamp(1rem, 3vw, 1.4rem);
+            font-weight: 500;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .update-notice {
+            background: linear-gradient(135deg, var(--accent-color), #c0392b);
+            color: white;
+            padding: 16px 24px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            box-shadow: var(--shadow-light);
+            animation: slideIn 0.5s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateY(-20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--secondary-color), #2980b9);
+            color: white;
+            border-radius: 16px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.3);
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        /* Timeline Styles */
+        .timeline-summary {
+            background: var(--gradient-card);
+            border-radius: 24px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: var(--shadow-medium);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .timeline-summary h2 {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+            font-weight: 700;
+        }
+
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .timeline-item {
+            text-align: center;
+            padding: 24px 20px;
+            background: linear-gradient(135deg, #9b59b6, #8e44ad);
+            color: white;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .timeline-item:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(155, 89, 182, 0.4);
+        }
+
+        .timeline-date {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .timeline-event {
+            font-size: 0.95rem;
+            opacity: 0.95;
+            line-height: 1.4;
+        }
+
+        /* Competition Styles */
+        .competitions-section {
+            margin-top: 50px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-header h2 {
+            color: white;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-header p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .competition-showcase {
+            background: var(--gradient-card);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: var(--shadow-medium);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .competition-showcase::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-color), var(--secondary-color));
+        }
+
+        .competition-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .competition-icon-large {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent-color), #c0392b);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            box-shadow: var(--shadow-light);
+        }
+
+        .competition-info h3 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .competition-info p {
+            color: var(--text-light);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .detail-card {
+            background: var(--background-light);
+            padding: 24px;
+            border-radius: 16px;
+            box-shadow: var(--shadow-light);
+        }
+
+        .detail-card h4 {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .detail-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .detail-list li {
+            padding: 8px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .detail-list li:last-child {
+            border-bottom: none;
+        }
+
+        .detail-list li::before {
+            content: "✓";
+            color: var(--success-color);
+            font-weight: 700;
+            min-width: 16px;
+            margin-top: 2px;
+        }
+
+        .criteria-list li::before {
+            content: "⭐";
+            color: var(--warning-color);
+        }
+
+        /* Awards Section */
+        .awards-section {
+            background: linear-gradient(135deg, var(--warning-color), #e67e22);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px 0;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .awards-section h4 {
+            text-align: center;
+            font-size: 1.4rem;
+            margin-bottom: 24px;
+            font-weight: 700;
+        }
+
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .award-item {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .award-rank {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .award-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .award-details {
+            font-size: 0.9rem;
+            opacity: 0.95;
+            line-height: 1.4;
+        }
+
+        .awards-note {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        /* Info Section */
+        .info-section {
+            background: linear-gradient(135deg, var(--secondary-color), #2980b9);
+            color: white;
+            padding: 40px;
+            border-radius: 24px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .info-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .info-section p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 30px 0;
+        }
+
+        .category-item {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .category-item:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px);
+        }
+
+        .category-item h4 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .category-item p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        .budget-highlight {
+            margin-top: 30px;
+            padding: 24px;
+            background: rgba(231, 76, 60, 0.9);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+        }
+
+        .budget-highlight h3 {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .budget-highlight p {
+            font-size: 1rem;
+            opacity: 0.95;
+            margin: 0;
+        }
+
+        /* Button Styles */
+        .btn-register {
+            background: linear-gradient(135deg, var(--success-color), #229954);
+            color: white;
+            padding: 16px 32px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-register:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(39, 174, 96, 0.3);
+            background: linear-gradient(135deg, #229954, #1e8449);
+        }
+
+        .btn-register:active {
+            transform: translateY(0);
+        }
+
+        .btn-register:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(44, 62, 80, 0.95);
+            color: white;
+            text-align: center;
+            padding: 50px 40px;
+            border-radius: 24px;
+            margin-top: 50px;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer h3 {
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+
+        .footer p {
+            font-size: 1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 24px;
+            line-height: 1.6;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .footer-update {
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+        }
+
+        .footer-update h4 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .footer-update p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, var(--secondary-color), #2980b9);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 56px;
+            height: 56px;
+            font-size: 1.4rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-medium);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .scroll-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-to-top:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(52, 152, 219, 0.4);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 16px;
+            }
+
+            .header {
+                padding: 30px 20px;
+            }
+
+            .details-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .timeline-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .stats-bar {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 16px;
+            }
+
+            .categories-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .awards-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .competition-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-bar {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-summary {
+                padding: 24px;
+            }
+
+            .info-section {
+                padding: 24px;
+            }
+
+            .footer {
+                padding: 30px 20px;
+            }
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Modal Styles */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header fade-in">
+            <div class="update-notice">
+                <i class="fas fa-calendar-exclamation"></i>
+                <strong>JADWAL TERBARU:</strong> Dies Natalis 2025 dipindah ke 13 September 2025
+            </div>
+            
+            <h1>
+                <i class="fas fa-trophy"></i>
+                Dies Natalis 2025
+            </h1>
+            
+            <p class="subtitle">
+                Lomba Kreatif Mahasiswa - Inovasi dan Kreativitas di Era Digital
+            </p>
+            
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Kategori Lomba</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">Hari Kompetisi</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">30</span>
+                    <span class="stat-label">Total Pemenang</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">51M+</span>
+                    <span class="stat-label">Total Hadiah (Rp)</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Timeline Section -->
+        <section class="timeline-summary fade-in">
+            <h2>
+                <i class="fas fa-calendar-alt"></i>
+                Timeline Pelaksanaan
+            </h2>
+            
+            <div class="timeline-grid">
+                <div class="timeline-item">
+                    <div class="timeline-date">29 Agustus 2025</div>
+                    <div class="timeline-event">Pengumuman & Pembukaan Pendaftaran</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">29-31 Agustus 2025</div>
+                    <div class="timeline-event">Periode Pendaftaran Peserta</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">31 Agustus 2025</div>
+                    <div class="timeline-event">Deadline Pengumpulan Karya</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">1-12 September 2025</div>
+                    <div class="timeline-event">Proses Penjurian Komprehensif</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">13 September 2025</div>
+                    <div class="timeline-event">🎉 Pengumuman Pemenang & Dies Natalis</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competition Showcase -->
+        <section class="competitions-section">
+            <div class="section-header">
+                <h2>Lomba Kreatif</h2>
+                <p>Contoh kategori lomba dengan hadiah menarik untuk mengembangkan kreativitas mahasiswa</p>
+            </div>
+
+            <div class="competition-showcase fade-in">
+                <div class="competition-header">
+                    <div class="competition-icon-large">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="competition-info">
+                        <h3>Lomba Video Kreatif "Sehari Menjadi Mahasiswa"</h3>
+                        <p>
+                            Buat video berdurasi 1-3 menit yang menggambarkan kehidupan sehari-hari mahasiswa, 
+                            mencakup tantangan, kegiatan kampus, atau momen unik selama perkuliahan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <h4>
+                            <i class="fas fa-list-check"></i>
+                            Aturan Lomba
+                        </h4>
+                        <ul class="detail-list">
+                            <li>Durasi video maksimal 3 menit</li>
+                            <li>Tema mencerminkan kehidupan sehari-hari mahasiswa</li>
+                            <li>Video harus orisinal dan tidak mengandung unsur SARA</li>
+                            <li>Musik latar diperbolehkan (bebas royalti)</li>
+                            <li>Kirim melalui Instagram atau Google Drive</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-card">
+                        <h4>
+                            <i class="fas fa-star"></i>
+                            Kriteria Penilaian
+                        </h4>
+                        <ul class="detail-list criteria-list">
+                            <li><strong>Kreativitas (30%):</strong> Keunikan konsep video</li>
+                            <li><strong>Pesan & Relevansi (30%):</strong> Kesesuaian dengan tema</li>
+                            <li><strong>Kualitas Produksi (20%):</strong> Kualitas gambar dan suara</li>
+                            <li><strong>Engagement (20%):</strong> Interaksi media sosial</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="awards-section">
+                    <h4>
+                        <i class="fas fa-trophy"></i>
+                        Struktur Hadiah (Berlaku untuk Semua Kategori)
+                    </h4>
+                    
+                    <div class="awards-grid">
+                        <div class="award-item">
+                            <div class="award-rank">🥇</div>
+                            <div class="award-title">Juara 1</div>
+                            <div class="award-details">
+                                • Sertifikat + Piagam<br>
+                                • Diskon SPP 50%<br>
+                                • Baju Kaos Eksklusif<br>
+                                • Voucher Rp 500.000
+                            </div>
+                        </div>
+                        
+                        <div class="award-item">
+                            <div class="award-rank">🥈</div>
+                            <div class="award-title">Juara 2</div>
+                            <div class="award-details">
+                                • Sertifikat + Piagam<br>
+                                • Diskon SPP 25%<br>
+                                • Baju Kaos Eksklusif<br>
+                                • Voucher Rp 300.000
+                            </div>
+                        </div>
+                        
+                        <div class="award-item">
+                            <div class="award-rank">🥉</div>
+                            <div class="award-title">Juara 3</div>
+                            <div class="award-details">
+                                • Sertifikat + Piagam<br>
+                                • Baju Kaos Eksklusif<br>
+                                • Voucher Rp 200.000
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="awards-note">
+                        *Diskon SPP berlaku untuk 1 semester ke depan
+                    </div>
+                </div>
+
+                <button class="btn-register" data-competition="Video Kreatif">
+                    <i class="fas fa-user-plus"></i>
+                    Daftar Sekarang
+                </button>
+            </div>
+        </section>
+
+        <!-- Info Section -->
+        <section class="info-section fade-in">
+            <h2>
+                <i class="fas fa-info-circle"></i>
+                10 Kategori Lomba Kreatif
+            </h2>
+            
+            <p>
+                <strong>Struktur hadiah di atas berlaku untuk SEMUA kategori lomba kreatif!</strong>
+            </p>
+
+            <div class="categories-grid">
+                <div class="category-item">
+                    <h4><i class="fas fa-video"></i> Video Kreatif</h4>
+                    <p>Sehari Menjadi Mahasiswa</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-palette"></i> Desain Poster</h4>
+                    <p>Digital Creative</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-camera"></i> Fotografi</h4>
+                    <p>Momen Kampus</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fab fa-tiktok"></i> TikTok Challenge</h4>
+                    <p>Kampus Life</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-microphone"></i> Podcast Kreatif</h4>
+                    <p>Student Journey</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-lightbulb"></i> Desain Produk</h4>
+                    <p>Inovatif</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-mask"></i> Cosplay</h4>
+                    <p>Mahasiswa</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-code"></i> Inovasi Teknologi</h4>
+                    <p>Campus Tech</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-pen-fancy"></i> Menulis Esai</h4>
+                    <p>Artikel Kreatif</p>
+                </div>
+                <div class="category-item">
+                    <h4><i class="fas fa-music"></i> Musik Kreatif</h4>
+                    <p>Cover Lagu Kampus</p>
+                </div>
+            </div>
+
+            <div class="budget-highlight">
+                <h3>
+                    <i class="fas fa-coins"></i>
+                    Total Estimasi Hadiah: Rp 51.250.000
+                </h3>
+                <p>
+                    Meliputi diskon SPP, voucher merchant, merchandise eksklusif, 
+                    dan sertifikat untuk 30 pemenang dari 10 kategori lomba!
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer fade-in">
+            <h3>
+                <i class="fas fa-envelope"></i>
+                Informasi & Kontak
+            </h3>
+            
+            <p>
+                Untuk informasi lebih lanjut mengenai pendaftaran dan ketentuan lomba Dies Natalis 2025, 
+                silakan hubungi panitia penyelenggara melalui kontak di bawah ini.
+            </p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>diesnatalis2025@kampus.ac.id</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+62 XXX-XXXX-XXXX</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-instagram"></i>
+                    <span>@diesnatalis2025</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp Official</span>
+                </div>
+            </div>
+            
+            <div class="footer-update">
+                <h4>
+                    <i class="fas fa-calendar-check"></i>
+                    Update Terakhir: 29 Agustus 2025
+                </h4>
+                <p>
+                    Jadwal Dies Natalis dipindah ke 13 September 2025 untuk persiapan yang lebih optimal 
+                    dan memberikan kesempatan yang lebih baik bagi seluruh mahasiswa.
+                </p>
+            </div>
+            
+            <p style="margin-top: 30px; opacity: 0.8; font-size: 0.9rem;">
+                © 2025 Panitia Dies Natalis - Kampus Amamapare. Seluruh hak cipta dilindungi undang-undang.
+            </p>
+        </footer>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // Professional JavaScript Implementation
+        class DiesNatalisWebsite {
+            constructor() {
+                this.init();
+            }
+
+            init() {
+                this.setupScrollToTop();
+                this.setupRegistrationButtons();
+                this.setupScrollAnimations();
+                this.setupResponsiveFeatures();
+                this.showLoadedContent();
+            }
+
+            // Scroll to Top Functionality
+            setupScrollToTop() {
+                const scrollButton = document.getElementById('scrollToTop');
+                
+                window.addEventListener('scroll', () => {
+                    if (window.pageYOffset > 300) {
+                        scrollButton.classList.add('show');
+                    } else {
+                        scrollButton.classList.remove('show');
+                    }
+                });
+
+                scrollButton.addEventListener('click', () => {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+
+            // Registration Button Functionality
+            setupRegistrationButtons() {
+                const registerButtons = document.querySelectorAll('.btn-register');
+                
+                registerButtons.forEach(button => {
+                    button.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        
+                        const competition = button.getAttribute('data-competition') || 'Lomba Kreatif';
+                        
+                        // Show loading state
+                        const originalText = button.innerHTML;
+                        button.innerHTML = '<span class="loading"></span> Memproses...';
+                        button.disabled = true;
+                        
+                        // Simulate processing time
+                        setTimeout(() => {
+                            this.showRegistrationModal(competition);
+                            
+                            // Reset button
+                            button.innerHTML = originalText;
+                            button.disabled = false;
+                        }, 1000);
+                    });
+                });
+            }
+
+            // Show Registration Modal
+            showRegistrationModal(competition) {
+                const modal = document.createElement('div');
+                modal.className = 'modal-overlay';
+                
+                modal.innerHTML = `
+                    <div class="modal-content">
+                        <div style="font-size: 3rem; margin-bottom: 20px;">🎉</div>
+                        <h3 style="color: var(--primary-color); margin-bottom: 16px; font-size: 1.5rem;">
+                            Terima Kasih atas Minat Anda!
+                        </h3>
+                        <p style="color: var(--text-light); margin-bottom: 20px; line-height: 1.6;">
+                            Anda telah memilih untuk mengikuti <strong>"${competition}"</strong>
+                        </p>
+                        <div style="background: var(--background-light); padding: 20px; border-radius: 12px; margin: 20px 0; text-align: left;">
+                            <h4 style="color: var(--primary-color); margin-bottom: 12px;">💰 Hadiah Menarik Menanti:</h4>
+                            <ul style="margin: 0; padding-left: 20px; color: var(--text-color);">
+                                <li>🥇 <strong>Juara 1:</strong> Diskon SPP 50% + Voucher Rp 500.000</li>
+                                <li>🥈 <strong>Juara 2:</strong> Diskon SPP 25% + Voucher Rp 300.000</li>
+                                <li>🥉 <strong>Juara 3:</strong> Voucher Rp 200.000</li>
+                            </ul>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 30px; font-size: 0.9rem;">
+                            Silakan hubungi panitia melalui kontak yang tersedia untuk informasi pendaftaran lebih lanjut.
+                        </p>
+                        <button onclick="this.closest('.modal-overlay').remove()" style="
+                            background: linear-gradient(135deg, var(--secondary-color), #2980b9);
+                            color: white;
+                            border: none;
+                            padding: 12px 30px;
+                            border-radius: 8px;
+                            font-weight: 600;
+                            cursor: pointer;
+                            transition: all 0.3s ease;
+                        ">
+                            Tutup
+                        </button>
+                    </div>
+                `;
+                
+                document.body.appendChild(modal);
+                
+                // Close on background click
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        modal.remove();
+                    }
+                });
+            }
+
+            // Scroll Animations
+            setupScrollAnimations() {
+                const animationElements = document.querySelectorAll('.fade-in');
+                
+                const observerOptions = {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                };
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                        }
+                    });
+                }, observerOptions);
+
+                animationElements.forEach(element => {
+                    observer.observe(element);
+                });
+            }
+
+            // Responsive Features
+            setupResponsiveFeatures() {
+                // Handle mobile optimization
+                let lastScrollTop = 0;
+                
+                window.addEventListener('scroll', () => {
+                    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                    lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+                });
+
+                // Optimize for touch devices
+                if ('ontouchstart' in window) {
+                    document.body.classList.add('touch-device');
+                }
+            }
+
+            // Show content when loaded
+            showLoadedContent() {
+                document.body.style.opacity = '1';
+                
+                setTimeout(() => {
+                    document.body.classList.add('loaded');
+                }, 100);
+            }
+        }
+
+        // Initialize the website when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            new DiesNatalisWebsite();
+        });
+    </script>
+</body>
+</html>

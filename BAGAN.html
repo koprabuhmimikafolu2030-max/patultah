@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dies Natalis 2025 - Lomba Kreatif</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 20px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .header .subtitle {
+            color: #7f8c8d;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border-radius: 12px;
+            min-width: 120px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .competitions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .competition-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .competition-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .competition-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .competition-title {
+            font-size: 1.6rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .competition-description {
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .details-section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #34495e;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .rules-list, .criteria-list, .timeline-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .rules-list li, .criteria-list li, .timeline-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ecf0f1;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .rules-list li::before {
+            content: "✓";
+            color: #27ae60;
+            font-weight: bold;
+            min-width: 15px;
+        }
+
+        .criteria-list li::before {
+            content: "⭐";
+            min-width: 15px;
+        }
+
+        .timeline-list li::before {
+            content: "📅";
+            min-width: 15px;
+        }
+
+        .awards {
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+            color: white;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .awards h4 {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .awards ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .awards li {
+            padding: 5px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .awards li::before {
+            content: "🏆";
+        }
+
+        .btn-register {
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .btn-register:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(46, 204, 113, 0.3);
+        }
+
+        .timeline-summary {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .timeline-summary h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 2rem;
+        }
+
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .timeline-item {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #9b59b6, #8e44ad);
+            color: white;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .timeline-item:hover {
+            transform: scale(1.05);
+        }
+
+        .timeline-date {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .timeline-event {
+            font-size: 0.9rem;
+        }
+
+        .footer {
+            background: rgba(44, 62, 80, 0.95);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .competitions-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .stats-bar {
+                gap: 15px;
+            }
+
+            .stat-item {
+                min-width: 100px;
+                padding: 10px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+        }
+
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        .scroll-to-top:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.4);
+        }
+
+        .competition-number {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .competition-card {
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-trophy"></i> Dies Natalis 2025</h1>
+            <p class="subtitle">Lomba Kreatif - Inovasi dan Kreativitas di Era Mahasiswa</p>
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span>Kategori Lomba</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span>Hari Kompetisi</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">30</span>
+                    <span>Total Hadiah</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="timeline-summary">
+            <h2><i class="fas fa-calendar-alt"></i> Timeline Umum</h2>
+            <div class="timeline-grid">
+                <div class="timeline-item">
+                    <div class="timeline-date">29 Agustus 2025</div>
+                    <div class="timeline-event">Pengumuman & Buka Pendaftaran</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">29-31 Agustus 2025</div>
+                    <div class="timeline-event">Periode Pendaftaran</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">31 Agustus 2025</div>
+                    <div class="timeline-event">Deadline Pengumpulan Karya</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">1 September 2025</div>
+                    <div class="timeline-event">Proses Penjurian</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2 September 2025</div>
+                    <div class="timeline-event">Pengumuman Pemenang</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="competitions-grid">
+            <!-- Competition 1: Video Kreatif -->
+            <div class="competition-card">
+                <div class="competition-number">1</div>
+                <div class="competition-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3 class="competition-title">Lomba Video Kreatif "Sehari Menjadi Mahasiswa"</h3>
+                <p class="competition-description">
+                    Buat video berdurasi 1-3 menit yang menggambarkan kehidupan sehari-hari mahasiswa, 
+                    mencakup tantangan, kegiatan kampus, atau momen unik selama perkuliahan.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Durasi video maksimal 3 menit</li>
+                        <li>Tema mencerminkan kehidupan sehari-hari mahasiswa</li>
+                        <li>Video harus orisinal dan tidak mengandung unsur SARA</li>
+                        <li>Musik latar diperbolehkan (bebas royalti)</li>
+                        <li>Kirim melalui Instagram atau Google Drive</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas (30%):</strong> Keunikan konsep video</li>
+                        <li><strong>Pesan & Relevansi (30%):</strong> Kesesuaian dengan tema</li>
+                        <li><strong>Kualitas Produksi (20%):</strong> Kualitas gambar dan suara</li>
+                        <li><strong>Engagement (20%):</strong> Interaksi media sosial</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Uang tunai + merchandise + sertifikat</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher belanja</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 2: Desain Poster -->
+            <div class="competition-card">
+                <div class="competition-number">2</div>
+                <div class="competition-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3 class="competition-title">Lomba Desain Poster Digital</h3>
+                <p class="competition-description">
+                    Desain poster digital bertema "Inovasi dan Kreativitas di Era Mahasiswa" 
+                    yang menggambarkan semangat Dies Natalis.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Dibuat menggunakan software desain grafis</li>
+                        <li>Poster harus orisinal dan belum dipublikasi</li>
+                        <li>Format PNG/JPEG, maksimal 5 MB</li>
+                        <li>Tema harus tercermin jelas dalam desain</li>
+                        <li>Kirim melalui email atau Google Drive</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas (40%):</strong> Originalitas konsep desain</li>
+                        <li><strong>Estetika (30%):</strong> Komposisi warna dan tata letak</li>
+                        <li><strong>Relevansi Tema (20%):</strong> Kesesuaian dengan tema</li>
+                        <li><strong>Pesan Visual (10%):</strong> Komunikasi pesan visual</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Voucher desain + merchandise + sertifikat</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher belanja</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 3: Fotografi -->
+            <div class="competition-card">
+                <div class="competition-number">3</div>
+                <div class="competition-icon">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <h3 class="competition-title">Lomba Fotografi "Momen Kampus"</h3>
+                <p class="competition-description">
+                    Abadikan foto yang menggambarkan momen inspiratif atau unik di kampus, 
+                    seperti kegiatan mahasiswa, suasana belajar, atau keindahan kampus.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Foto harus orisinal dan diambil sendiri</li>
+                        <li>Tidak mengandung unsur SARA atau kekerasan</li>
+                        <li>Format JPG/PNG, maksimal 5 MB</li>
+                        <li>Maksimal 3 foto per peserta</li>
+                        <li>Upload dengan hashtag #MomenKampus2025</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas (40%):</strong> Sudut pandang dan komposisi</li>
+                        <li><strong>Estetika (30%):</strong> Kualitas visual dan pencahayaan</li>
+                        <li><strong>Emosi (20%):</strong> Cerita yang tersampaikan</li>
+                        <li><strong>Relevansi Tema (10%):</strong> Kesesuaian dengan tema</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Kamera digital + frame foto + sertifikat</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher foto</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 4: TikTok Challenge -->
+            <div class="competition-card">
+                <div class="competition-number">4</div>
+                <div class="competition-icon">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+                <h3 class="competition-title">Lomba TikTok Challenge Kampus</h3>
+                <p class="competition-description">
+                    Buat video TikTok yang menggambarkan kehidupan kampus atau tantangan mahasiswa, 
+                    bisa berupa parodi, tutorial, atau kegiatan sosial.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Video berdurasi maksimal 60 detik</li>
+                        <li>Tema berkaitan dengan kehidupan kampus</li>
+                        <li>Gunakan musik bebas royalti</li>
+                        <li>Upload dengan hashtag resmi acara</li>
+                        <li>Tag akun kampus resmi</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas (40%):</strong> Keunikan ide dan konsep</li>
+                        <li><strong>Engagement (30%):</strong> Like, komentar, dan share</li>
+                        <li><strong>Penggunaan Efek (20%):</strong> Musik dan efek kreatif</li>
+                        <li><strong>Relevansi Tema (10%):</strong> Kehidupan mahasiswa</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Merchandise + sertifikat + tampil di acara</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher hiburan</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 5: Podcast -->
+            <div class="competition-card">
+                <div class="competition-number">5</div>
+                <div class="competition-icon">
+                    <i class="fas fa-microphone"></i>
+                </div>
+                <h3 class="competition-title">Lomba Podcast Kreatif</h3>
+                <p class="competition-description">
+                    Buat podcast berdurasi 5-10 menit yang membahas tema "Perjalanan Mahasiswa" 
+                    atau "Inovasi di Dunia Pendidikan".
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Durasi podcast 5-10 menit</li>
+                        <li>Harus orisinal dan belum dipublikasi</li>
+                        <li>Format audio MP3/WAV</li>
+                        <li>Upload melalui Spotify, Anchor, atau Google Drive</li>
+                        <li>Tema sesuai yang ditentukan</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas & Konten (40%):</strong> Ide dan kedalaman</li>
+                        <li><strong>Penyampaian (30%):</strong> Kejelasan suara dan gaya</li>
+                        <li><strong>Relevansi Tema (20%):</strong> Kesesuaian tema</li>
+                        <li><strong>Engagement (10%):</strong> Pemutaran dan interaksi</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Microphone podcast + sertifikat + tampil</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher podcasting</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 6: Desain Produk -->
+            <div class="competition-card">
+                <div class="competition-number">6</div>
+                <div class="competition-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <h3 class="competition-title">Lomba Desain Produk Inovatif</h3>
+                <p class="competition-description">
+                    Rancang produk baru yang berguna bagi mahasiswa atau kehidupan kampus, 
+                    seperti aplikasi, alat praktis, atau solusi inovatif lainnya.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Desain produk harus orisinal</li>
+                        <li>Bisa berupa gambar atau prototipe digital</li>
+                        <li>Kirim proposal + gambar/video demo</li>
+                        <li>Tidak harus sudah diproduksi</li>
+                        <li>Konsep harus jelas dan praktis</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Inovasi (40%):</strong> Keunikan dan solusi masalah</li>
+                        <li><strong>Praktikalitas (30%):</strong> Dapat diterapkan di kampus</li>
+                        <li><strong>Presentasi (20%):</strong> Penyampaian konsep visual</li>
+                        <li><strong>Relevansi (10%):</strong> Inovasi di kampus</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Uang tunai + kesempatan pengembangan</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher belanja</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 7: Cosplay -->
+            <div class="competition-card">
+                <div class="competition-number">7</div>
+                <div class="competition-icon">
+                    <i class="fas fa-mask"></i>
+                </div>
+                <h3 class="competition-title">Lomba Cosplay Mahasiswa</h3>
+                <p class="competition-description">
+                    Buat kostum atau cosplay yang berhubungan dengan dunia kampus, 
+                    berdasarkan karakter atau tokoh inspiratif dari dunia akademik atau teknologi.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Individu atau kelompok</li>
+                        <li>Kostum orisinal dengan elemen kampus</li>
+                        <li>Upload foto/video dengan hashtag</li>
+                        <li>Menghormati nilai-nilai kampus</li>
+                        <li>Tidak mengandung unsur SARA</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas Kostum (40%):</strong> Keunikan desain</li>
+                        <li><strong>Relevansi Tema (30%):</strong> Dunia kampus/pendidikan</li>
+                        <li><strong>Ekspresi (20%):</strong> Kualitas presentasi</li>
+                        <li><strong>Engagement (10%):</strong> Interaksi media sosial</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Merchandise + tampil di acara + sertifikat</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher hiburan</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 8: Teknologi -->
+            <div class="competition-card">
+                <div class="competition-number">8</div>
+                <div class="competition-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 class="competition-title">Lomba Inovasi Teknologi</h3>
+                <p class="competition-description">
+                    Rancang alat atau aplikasi teknologi yang bermanfaat untuk meningkatkan 
+                    kehidupan kampus atau produktivitas mahasiswa.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Produk berupa desain alat/aplikasi praktis</li>
+                        <li>Kirim proposal, prototipe, atau video demo</li>
+                        <li>Upload melalui Google Drive</li>
+                        <li>Tidak harus sudah diproduksi</li>
+                        <li>Konsep jelas dan dapat diterapkan</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Inovasi (40%):</strong> Keunikan dan solusi masalah</li>
+                        <li><strong>Praktikalitas (30%):</strong> Penerapan di kampus</li>
+                        <li><strong>Presentasi (20%):</strong> Penyampaian konsep</li>
+                        <li><strong>Relevansi (10%):</strong> Inovasi teknologi kampus</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Uang tunai + kesempatan pengembangan</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher teknologi</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 9: Esai -->
+            <div class="competition-card">
+                <div class="competition-number">9</div>
+                <div class="competition-icon">
+                    <i class="fas fa-pen-fancy"></i>
+                </div>
+                <h3 class="competition-title">Lomba Menulis Esai atau Artikel Kreatif</h3>
+                <p class="competition-description">
+                    Tulis esai atau artikel kreatif mengenai topik terkait Dies Natalis, 
+                    seperti "Masa Depan Mahasiswa di Era Digital" atau "Inovasi dalam Pendidikan Tinggi".
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Artikel harus orisinal dan belum dipublikasi</li>
+                        <li>Panjang 500-1000 kata</li>
+                        <li>Format Times New Roman, ukuran 12</li>
+                        <li>Kirim melalui Google Drive atau email</li>
+                        <li>Sesuai tema yang ditentukan</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas (40%):</strong> Ide baru dan menarik</li>
+                        <li><strong>Kualitas Penulisan (30%):</strong> Struktur dan bahasa</li>
+                        <li><strong>Relevansi Tema (20%):</strong> Kesesuaian tema</li>
+                        <li><strong>Daya Tarik (10%):</strong> Menarik perhatian</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Uang tunai + voucher buku + publikasi</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher buku</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+
+            <!-- Competition 10: Musik -->
+            <div class="competition-card">
+                <div class="competition-number">10</div>
+                <div class="competition-icon">
+                    <i class="fas fa-music"></i>
+                </div>
+                <h3 class="competition-title">Lomba Musik Kreatif: Cover Lagu Tema Kampus</h3>
+                <p class="competition-description">
+                    Buat cover lagu dengan tema kampus. Lagu populer yang diubah liriknya 
+                    agar relevan dengan kehidupan mahasiswa atau lagu kampus yang diaransemen ulang.
+                </p>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-list-ul"></i> Aturan Lomba</h4>
+                    <ul class="rules-list">
+                        <li>Individu atau kelompok</li>
+                        <li>Durasi video cover maksimal 5 menit</li>
+                        <li>Lagu relevan dengan tema kampus</li>
+                        <li>Upload dengan hashtag yang ditentukan</li>
+                        <li>Gunakan alat musik yang sesuai</li>
+                    </ul>
+                </div>
+
+                <div class="details-section">
+                    <h4 class="section-title"><i class="fas fa-star"></i> Kriteria Penilaian</h4>
+                    <ul class="criteria-list">
+                        <li><strong>Kreativitas & Aransemen (40%):</strong> Nuansa baru</li>
+                        <li><strong>Teknik (30%):</strong> Kualitas vokal dan musik</li>
+                        <li><strong>Relevansi Tema (20%):</strong> Kehidupan kampus</li>
+                        <li><strong>Engagement (10%):</strong> Interaksi media sosial</li>
+                    </ul>
+                </div>
+
+                <div class="awards">
+                    <h4><i class="fas fa-trophy"></i> Penghargaan</h4>
+                    <ul>
+                        <li>Juara 1: Alat musik + merchandise + sertifikat</li>
+                        <li>Juara 2: Merchandise kampus + sertifikat</li>
+                        <li>Juara 3: Sertifikat + voucher hiburan</li>
+                    </ul>
+                </div>
+
+                <button class="btn-register">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <h3><i class="fas fa-info-circle"></i> Informasi Kontak</h3>
+            <p>Untuk informasi lebih lanjut mengenai lomba Dies Natalis 2025, 
+               silakan hubungi panitia penyelenggara.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>diesnatalis2025@kampus.ac.id</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+62 XXX-XXXX-XXXX</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-instagram"></i>
+                    <span>@diesnatalis2025</span>
+                </div>
+            </div>
+            
+            <p style="margin-top: 20px; opacity: 0.8;">
+                © 2025 Panitia Dies Natalis - Kampus Amamapare. Semua hak dilindungi.
+            </p>
+        </footer>
+    </div>
+
+    <button class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Smooth scrolling to top
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Show/hide scroll to top button
+        window.addEventListener('scroll', function() {
+            const scrollButton = document.querySelector('.scroll-to-top');
+            if (window.pageYOffset > 300) {
+                scrollButton.style.display = 'block';
+            } else {
+                scrollButton.style.display = 'none';
+            }
+        });
+
+        // Register button functionality
+        document.querySelectorAll('.btn-register').forEach(button => {
+            button.addEventListener('click', function() {
+                const competitionTitle = this.closest('.competition-card').querySelector('.competition-title').textContent;
+                alert(`Terima kasih atas minat Anda untuk mengikuti "${competitionTitle}"!\n\nSilakan hubungi panitia melalui kontak yang tersedia untuk informasi pendaftaran lebih lanjut.`);
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all competition cards
+        document.querySelectorAll('.competition-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Initialize scroll button as hidden
+        document.querySelector('.scroll-to-top').style.display = 'none';
+    </script>
+</body>
+</html>

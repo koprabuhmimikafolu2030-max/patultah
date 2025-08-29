@@ -1,0 +1,30 @@
+{
+  "name": "dies-natalis-2025-amamapare",
+  "version": "1.0.0",
+  "description": "Website resmi Dies Natalis 2025 Kampus Politeknik Amamapare Timika",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve .",
+    "build": "echo 'Static site - no build needed'",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "dies-natalis",
+    "kampus-amamapare",
+    "lomba-kreatif",
+    "mahasiswa",
+    "timika",
+    "papua"
+  ],
+  "author": "Panitia Dies Natalis 2025",
+  "license": "MIT",
+  "homepage": "https://koprabuhmimikafolu2030-max.github.io/patultah/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/koprabuhmimikafolu2030-max/patultah.git"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
